@@ -1,8 +1,21 @@
 # How to use this modified PDF.js Viewer
-1. Make changes you want, which is likely to `web/viewer.html`.
-2. Run `npx gulp generic` to export the viewer. This will create the build locally in `build/generic`. This built output is also copied to the `output` folder.
-3. Commit and push the changes to the private repository using `git push private master`.
-4. Pull the built files from the client repository.
+
+The built viewer is published to GitHub Packages as `@cognitotuition/pdfjs-viewer`.
+
+## Making changes
+1. Make the changes you want, which is likely to `web/viewer.html`.
+2. Run `npx gulp generic` to build the viewer locally into `build/generic` and check it works.
+3. Commit and push the changes, then merge them into `master`.
+
+## Releasing a new version
+1. Pick the next version number, for example `1.2.3`.
+2. Tag the commit on `master` and push the tag:
+
+       git tag viewer-v1.2.3
+       git push origin viewer-v1.2.3
+
+3. The `Publish viewer package` workflow builds the viewer and publishes that version.
+4. Bump `@cognitotuition/pdfjs-viewer` in the client repository.
 
 ---
 
