@@ -1,5 +1,5 @@
 {
-  "name": "@cognitotuition/pdfjs-viewer",
+  "name": "@cognitotuition/pdf-viewer",
   "version": "0.0.0",
   "description": "Prebuilt, customised PDF.js viewer served as static files.",
   "license": "Apache-2.0",

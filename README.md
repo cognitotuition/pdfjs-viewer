@@ -1,6 +1,6 @@
 # How to use this modified PDF.js Viewer
 
-The built viewer is published to GitHub Packages as `@cognitotuition/pdfjs-viewer`.
+The built viewer is published to GitHub Packages as `@cognitotuition/pdf-viewer`.
 
 ## Making changes
 1. Make the changes you want, which is likely to `web/viewer.html`.
@@ -15,7 +15,7 @@ The built viewer is published to GitHub Packages as `@cognitotuition/pdfjs-viewe
        git push origin viewer-v1.2.3
 
 3. The `Publish viewer package` workflow builds the viewer and publishes that version.
-4. Bump `@cognitotuition/pdfjs-viewer` in the client repository.
+4. Bump `@cognitotuition/pdf-viewer` in the client repository.
 
 ---
 
