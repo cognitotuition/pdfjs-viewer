@@ -30,6 +30,7 @@ export default [
       "**/l10n/",
       "**/docs/",
       "**/node_modules/",
+      "output/",
       "external/bcmaps/",
       "external/builder/fixtures/",
       "external/builder/fixtures_babel/",
